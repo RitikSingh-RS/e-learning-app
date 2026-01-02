@@ -1,0 +1,25 @@
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:ashokitdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 9090
+
+plan-api:
+  messages:
+    planSaveSucc: plan saved successfully
+    planSaveFail: plan saved failed
+    planUpdateSucc: plan updated successfully
+    planUpdateFail: plan update failed
+    planDeleteSucc: plan deleted successfully
+    planDeleteFail: plan delete failed
+    planStatusChangeSucc: plan status changed successfully
+    planStatusChangeFail: plan status change failed
